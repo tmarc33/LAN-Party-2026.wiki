@@ -1,4 +1,4 @@
-**Pedido do Cliente**
+##**Pedido do Cliente**
 
 O NEEI está a organizar uma LAN Party para o ano de 2026. São previstas cerca de 5000 inscrições.
 
@@ -6,6 +6,6 @@ Para tal, o NEEI gostaria de obter um orçamento para o desenvolvimento de um si
 
 O software deve ainda permitir a consulta dos resultados de cada torneio, em tempo real e após cada torneio.
 
-**Documentação do Projeto**
+##**Documentação do Projeto**
 - [Lista de Utilizadores](Lista-de-Utilizadores)
 - [Lista de Funcionalidades](Lista-de-Funcionalidades)
