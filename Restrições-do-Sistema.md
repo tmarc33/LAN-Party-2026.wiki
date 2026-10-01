@@ -1,15 +1,13 @@
-# Restrições do sistema
+# Restrições do Sistema
 
-As seguintes restrições foram identificadas a partir do pedido do cliente e da análise das funcionalidades e utilizadores do sistema. Estas restrições servirão de base à identificação dos requisitos não funcionais.
-
-| ID | Restrição | Descrição |
-|---|---|---|
-| R1 | Capacidade de inscrições | O sistema deve ser capaz de suportar aproximadamente 5000 inscrições na LAN Party. |
-| R2 | Resultados em tempo real | O sistema deve permitir que os resultados dos torneios sejam disponibilizados em tempo real durante a realização dos torneios. |
-| R3 | Persistência dos resultados | Os resultados dos torneios devem permanecer armazenados e disponíveis para consulta após o término dos respetivos torneios. |
-| R4 | Pagamentos de participantes externos | O sistema deve suportar o tratamento de pagamentos associados às inscrições de participantes externos à Universidade, quando aplicável. |
-| R5 | Controlo de acesso | O acesso às funcionalidades do sistema deve depender do tipo de utilizador e das permissões que lhe estão atribuídas. |
-| R6 | Suporte a vários torneios | O sistema deve permitir a gestão simultânea de vários torneios durante a LAN Party. |
-| R7 | Associação dos dados aos torneios | As inscrições, participantes e resultados devem estar corretamente associados ao respetivo torneio. |
-| R8 | Proteção da informação | O sistema deve proteger os dados dos utilizadores, inscrições, pagamentos e torneios contra acessos não autorizados. |
-| R9 | Disponibilidade durante o evento | O sistema deve estar disponível durante a realização da LAN Party para permitir a gestão das inscrições, torneios e consulta de resultados. |
+| ID | Categoria | Restrição | Descrição |
+|---|---|---|---|
+| R1 | Produto – Eficiência | Capacidade de inscrições | O sistema deve ter capacidade para gerir cerca de 5000 inscrições na LAN Party. |
+| R2 | Produto – Eficiência | Atualização dos resultados | Os resultados dos jogos devem ficar disponíveis para consulta em tempo real após serem registados. |
+| R3 | Produto – Fiabilidade | Persistência de dados | Os dados de inscrições, pagamentos e resultados devem ser armazenados de forma persistente e permanecer disponíveis após o término dos torneios. |
+| R4 | Produto – Segurança | Controlo de acesso | O acesso às funcionalidades do sistema deve ser limitado de acordo com o perfil e as permissões de cada utilizador. |
+| R5 | Produto – Segurança | Proteção dos dados | Os dados pessoais, de inscrições e de pagamentos devem ser protegidos contra acessos não autorizados. |
+| R6 | Produto – Usabilidade | Facilidade de utilização | O sistema deve permitir a sua utilização por participantes sem necessidade de conhecimentos técnicos especializados. |
+| R7 | Produto – Disponibilidade | Disponibilidade durante o evento | O sistema deve permanecer disponível durante o período de realização da LAN Party, de forma a permitir a gestão dos torneios e a consulta dos resultados. |
+| R8 | Externo – Regulatório | Proteção de dados pessoais | O tratamento dos dados pessoais dos participantes deve respeitar a legislação aplicável em matéria de proteção de dados. |
+| R9 | Externo – Regulatório | Pagamentos eletrónicos | O processamento de pagamentos de participantes externos deve cumprir a legislação e os requisitos de segurança aplicáveis às transações eletrónicas. |
